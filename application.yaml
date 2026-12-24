@@ -25,7 +25,7 @@ spec:
 
     spec:
       nodeSelector:
-        kubernetes.io/hostname: audio-node # Anpassen
+        kubernetes.io/hostname: mini-pc
 
       containers:
         - name: pipewire
